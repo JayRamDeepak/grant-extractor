@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "text": "Asha was granted 1,200 RSUs on 15 Jan 2026, vesting yearly over 4 years.",
+    "expected": {
+      "grant_date": "2026-01-15",
+      "shares": 1200,
+      "duration_months": 48,
+      "frequency": "yearly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 2,
+    "text": "Asha was granted 1,200 RSUs, vesting yearly over 4 years.",
+    "expected": {
+      "grant_date": null,
+      "shares": 1200,
+      "duration_months": 48,
+      "frequency": "yearly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 3,
+    "text": "On 2025-03-01 Ravi received 500 stock options vesting monthly over 36 months.",
+    "expected": {
+      "grant_date": "2025-03-01",
+      "shares": 500,
+      "duration_months": 36,
+      "frequency": "monthly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 4,
+    "text": "Grant date: March 3, 2026. Units: 800. Vesting: quarterly for 2 years.",
+    "expected": {
+      "grant_date": "2026-03-03",
+      "shares": 800,
+      "duration_months": 24,
+      "frequency": "quarterly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 5,
+    "text": "Meera got 2,000 options on 10 June 2025. They vest monthly over four years with a one-year cliff.",
+    "expected": {
+      "grant_date": "2025-06-10",
+      "shares": 2000,
+      "duration_months": 48,
+      "frequency": "monthly",
+      "cliff_months": 12
+    }
+  },
+  {
+    "id": 6,
+    "text": "We are pleased to award you 350 restricted stock units effective 1 April 2026.",
+    "expected": {
+      "grant_date": "2026-04-01",
+      "shares": 350,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 7,
+    "text": "Your RSU award vests quarterly over three years from the grant date of 30 September 2025.",
+    "expected": {
+      "grant_date": "2025-09-30",
+      "shares": null,
+      "duration_months": 36,
+      "frequency": "quarterly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 8,
+    "text": "Kiran was granted shares last January. They vest annually over 3 years.",
+    "expected": {
+      "grant_date": null,
+      "shares": null,
+      "duration_months": 36,
+      "frequency": "yearly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 9,
+    "text": "Award of 1.5k RSUs dated 5 Feb 2026; 25% vests each year for four years.",
+    "expected": {
+      "grant_date": "2026-02-05",
+      "shares": 1500,
+      "duration_months": 48,
+      "frequency": "yearly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 10,
+    "text": "Sana holds a grant of 900 units with a 6 month cliff, then monthly vesting; total period 2 years.",
+    "expected": {
+      "grant_date": null,
+      "shares": 900,
+      "duration_months": 24,
+      "frequency": "monthly",
+      "cliff_months": 6
+    }
+  },
+  {
+    "id": 11,
+    "text": "Grant of five hundred shares made on the 2nd of May 2025.",
+    "expected": {
+      "grant_date": "2025-05-02",
+      "shares": 500,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 12,
+    "text": "Offer letter (dated 3 Jan 2026): you will receive 600 RSUs, granted on 1 Feb 2026, vesting yearly over 3 years.",
+    "expected": {
+      "grant_date": "2026-02-01",
+      "shares": 600,
+      "duration_months": 36,
+      "frequency": "yearly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 13,
+    "text": "Originally 1,000 options were proposed, but the board approved 750 on 12 Aug 2025.",
+    "expected": {
+      "grant_date": "2025-08-12",
+      "shares": 750,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 14,
+    "text": "Employee ID 44821 was granted 120 units on 20/11/2025, vesting semi-annually over 2 years.",
+    "expected": {
+      "grant_date": "2025-11-20",
+      "shares": 120,
+      "duration_months": 24,
+      "frequency": "half-yearly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 15,
+    "text": "No cliff applies. 4,000 options, granted 7 July 2025, vest monthly over 48 months.",
+    "expected": {
+      "grant_date": "2025-07-07",
+      "shares": 4000,
+      "duration_months": 48,
+      "frequency": "monthly",
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 16,
+    "text": "The team lunch is on Friday at 1 pm.",
+    "expected": {
+      "grant_date": null,
+      "shares": null,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 17,
+    "text": "Please review the equity plan before the meeting on 4 March 2026.",
+    "expected": {
+      "grant_date": null,
+      "shares": null,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 18,
+    "text": "RSUs: 2,400. Cliff: 12 months. Vesting period: 48 months. Frequency: quarterly. Grant date: 2026-07-15.",
+    "expected": {
+      "grant_date": "2026-07-15",
+      "shares": 2400,
+      "duration_months": 48,
+      "frequency": "quarterly",
+      "cliff_months": 12
+    }
+  },
+  {
+    "id": 19,
+    "text": "Dev's grant (31 Dec 2024) covers 10,000 options; vesting schedule to be confirmed.",
+    "expected": {
+      "grant_date": "2024-12-31",
+      "shares": 10000,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": null
+    }
+  },
+  {
+    "id": 20,
+    "text": "Neha was granted stock on 9 Oct 2026 with a one year cliff. The number of units will follow.",
+    "expected": {
+      "grant_date": "2026-10-09",
+      "shares": null,
+      "duration_months": null,
+      "frequency": null,
+      "cliff_months": 12
+    }
+  }
+]
