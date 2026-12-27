@@ -23,5 +23,5 @@ A CLI that extracts grant date, shares and vesting terms from pasted text using 
 
 | Prompt | Pass rate |
 |---|---|
-| Baseline (qwen3.5:4b) | TODO /20 |
-| Final (qwen3.5:4b) | TODO /20 |
+| Baseline (qwen3.5:4b) | 7/20 |
+| Final (qwen3.5:4b) | 18/20 |

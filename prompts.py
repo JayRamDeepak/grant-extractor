@@ -19,7 +19,7 @@ PARTS = {
     ),
 }
 
-ACTIVE: tuple[str, ...] = ()  # add a part here once it improves the score
+ACTIVE: tuple[str, ...] = ('fewshot',)
 
 
 def build_system(parts: tuple[str, ...]) -> str:

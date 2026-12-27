@@ -17,3 +17,9 @@
 - Unique outputs at 0:
 - Unique outputs at 1:
 - Learned:
+
+## Evaluation runs
+- baseline: 7/20
+- + role: 5/20 (reverted)
+- + fewshot: 18/20 (kept)
+- + steps: 18/20 (reverted)
